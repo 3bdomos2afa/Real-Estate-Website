@@ -11,6 +11,12 @@ Live demo: https://real-estate-website-nu-seven.vercel.app
 
 ![Real Estate Website home page](docs/preview.svg)
 
+> This is a front-end prototype. Sign-in and checkout-style forms are demos. Do not enter real credentials or payment details.
+
+## What to explore
+
+The home page introduces featured properties. The villa and apartment pages each have their own gallery assets, styles and JavaScript. The sign-in and sign-up pages demonstrate interface design without a backend.
+
 ## Pages
 
 - `index.html` - home page with featured properties
@@ -21,6 +27,16 @@ Live demo: https://real-estate-website-nu-seven.vercel.app
 
 - HTML5, CSS3, vanilla JavaScript
 - Bootstrap (bundled in `lib/`)
+
+## Source map
+
+| Path | Role |
+| :--- | :--- |
+| [`index.html`](index.html) | Listing entry point |
+| [`CSS/`](CSS) | Shared presentation and page-level styles |
+| [`js/`](js) | Vanilla JavaScript for the property detail pages |
+| [`Pictures/`](Pictures) | Photos, brand imagery and media |
+| [`lib/`](lib) | Vendored Bootstrap, icons and fonts |
 
 ## Run locally
 
